@@ -1,0 +1,20 @@
+[project]
+name = "flemcee"
+version = "0.1.0"
+description = "MCP server for FL Studio using flapi"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+  "flapi @ file:///Users/tylertt/flapi",
+  "mcp[cli]>=1.26.0",
+]
+
+[project.scripts]
+flemcee = "flemcee.__main__:main"
+
+[build-system]
+requires = ["setuptools>=69.0.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
