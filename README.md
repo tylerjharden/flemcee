@@ -1,5 +1,8 @@
 # flemcee
 
+[![PyPI](https://img.shields.io/pypi/v/flemcee.svg)](https://pypi.org/project/flemcee/)
+[![Python](https://img.shields.io/pypi/pyversions/flemcee.svg)](https://pypi.org/project/flemcee/)
+
 MCP server for FL Studio powered by the `flapi` Python client. It exposes
 FL Studio control by executing Python inside FL Studio via Flapi.
 
